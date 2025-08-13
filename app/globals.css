@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #f90000;
+  --six: #FDE9E9;
+  --foreground: #171717;
+}
+@layer utilities {
+  .underline-50 {
+    position: relative;
+    display: inline-block;
+  }
+  
+  .underline-50::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 60%;
+    height: 6px;
+    background-color: currentColor;
+    border-radius: 50px ;
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+/* 
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+} */
+
+
+/*----------------------
+---Ant design modify----
+------------------------*/
+.ant-btn{
+  height: 48px !important;
+}
+
+.ant-input{
+  height: 48px !important;
+}
+textarea.ant-input{
+  height: auto !important;
+}
+.ant-select-single{
+  height: 48px !important;
+}
+.ant-picker{
+  height: 48px !important;
+  width: 100% !important;
+}
+
+/* -- menu items sidebar --- */
+.ant-menu-inline.ant-menu-root .ant-menu-item, .ant-menu-inline.ant-menu-root .ant-menu-submenu-title{
+  margin: 10px 0;
+  width: 100%;
+  border-radius: 0;
+ }
+ .ant-menu-light .ant-menu-item-selected, .ant-menu-light>.ant-menu .ant-menu-item-selected{
+  /* color: var(--primary); */
+  border-left: 4px solid var(--primary);
+ }
+ /* .ant-menu-light .ant-menu-item-selected svg, .ant-menu-light>.ant-menu .ant-menu-item-selected svg{
+  fill: var(--primary);
+  
+ } */
+ .ant-menu-light .ant-menu-submenu-selected >.ant-menu-submenu-title, .ant-menu-light>.ant-menu .ant-menu-submenu-selected >.ant-menu-submenu-title{
+  color: var(--primary);
+ }
+ /* .ant-menu-light .ant-menu-submenu-selected >.ant-menu-submenu-title svg, .ant-menu-light>.ant-menu .ant-menu-submenu-selected >.ant-menu-submenu-title svg{
+  fill: var(--primary);
+ } */
+ .ant-menu-title-content{
+   font-weight: 500;
+  }
+  .ant-menu-light .ant-menu-item-selected, .ant-menu-light>.ant-menu .ant-menu-item-selected{
+    background-color: var(--six)!important ;
+  }
+  /* -- menu items sidebar --- */
+/*----------------------
+---Ant design modify----
+------------------------*/
